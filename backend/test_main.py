@@ -28,7 +28,7 @@ def test_get_portfolio() -> None:
     assert len(payload["certifications"]) == 2
     assert len(payload["achievements"]) == 3
     assert payload["contact"]["email"] == "hafispmh755@gmail.com"
-    assert payload["contact"]["portfolio_handle"] == "Portfolio: hafismohamed725"
+    
 
 
 def test_get_experience() -> None:

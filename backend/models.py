@@ -84,7 +84,7 @@ class ContactData(BaseModel):
     heading: str
     email: str
     links: list[ContactLink]
-    portfolio_handle: str
+    portfolio_handle: str | None = None
     location_line: str
 
 
