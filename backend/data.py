@@ -523,7 +523,7 @@ PORTFOLIO_DATA = PortfolioResponse(
         heading="Contact",
         email="hafispmh755@gmail.com",
         links=[
-            ContactLink(label="+971504136132", href="tel:+971504136132"),
+            ContactLink(label="+9710503526165", href="tel:+9710503526165"),
             ContactLink(
                 label="LinkedIn",
                 href="https://linkedin.com/in/hafis-mohamed-p",
