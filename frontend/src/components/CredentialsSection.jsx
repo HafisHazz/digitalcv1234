@@ -19,24 +19,29 @@ export default function CredentialsSection({
         </div>
 
         <div className="cred-block">
-          <h3>Certifications</h3>
-          {certifications.map((cert) => (
-            <div className="cred-item" key={cert.title}>
-              <strong>{cert.title}</strong>
-              <p>
-                {cert.issuer} ({cert.year})
-              </p>
-            </div>
-          ))}
-        </div>
-
-        <div className="cred-block cred-wide">
           <h3>Key Achievements</h3>
           <ul className="cred-list">
             {achievements.map((item, idx) => (
               <li key={idx}>{item}</li>
             ))}
           </ul>
+        </div>
+
+        <div className="cred-block cred-wide">
+          <h3>Professional Certifications ({certifications.length})</h3>
+          <div className="cert-grid">
+            {certifications.map((cert) => (
+              <div className="cert-card" key={cert.title}>
+                {cert.category && (
+                  <span className="cert-cat">{cert.category}</span>
+                )}
+                <strong>{cert.title}</strong>
+                <p>
+                  {cert.issuer} ({cert.year})
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

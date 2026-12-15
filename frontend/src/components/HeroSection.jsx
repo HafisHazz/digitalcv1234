@@ -77,9 +77,21 @@ export default function HeroSection({ nav, hero }) {
 
       <div className="bar">
         <p>{hero.tagline}</p>
-        <a className="btn" href={hero.cta_href}>
-          {hero.cta_label}
-        </a>
+        <div className="bar-actions">
+          {hero.github_url && (
+            <a
+              className="ghost"
+              href={hero.github_url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+          )}
+          <a className="btn" href={hero.cta_href}>
+            {hero.cta_label}
+          </a>
+        </div>
       </div>
     </section>
   )

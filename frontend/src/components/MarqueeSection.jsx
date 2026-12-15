@@ -18,8 +18,9 @@ export default function MarqueeSection({ skills }) {
   const row1Ref = useRef(null)
   const row2Ref = useRef(null)
 
-  const row1Skills = skills.slice(0, 11)
-  const row2Skills = skills.slice(11)
+  const splitIndex = Math.ceil(skills.length / 2)
+  const row1Skills = skills.slice(0, splitIndex)
+  const row2Skills = skills.slice(splitIndex)
 
   useEffect(() => {
     const update = () => {

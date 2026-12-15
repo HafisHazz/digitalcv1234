@@ -11,8 +11,11 @@ from models import (
     PortfolioResponse,
     ProjectItem,
     ProjectStat,
+    RepoHighlight,
     SkillItem,
 )
+
+GITHUB_PROFILE_URL = "https://github.com/HafisHazz"
 
 PORTFOLIO_DATA = PortfolioResponse(
     nav=[
@@ -28,6 +31,7 @@ PORTFOLIO_DATA = PortfolioResponse(
         tagline="data analyst delivering accurate, data-driven business insights",
         cta_label="Contact Me",
         cta_href="#ct",
+        github_url=GITHUB_PROFILE_URL,
         photo_src="c pic-clean.png",
         photo_alt="Portrait of Hafis Mohamed",
         chips=[
@@ -44,40 +48,43 @@ PORTFOLIO_DATA = PortfolioResponse(
         "Power BI",
         "SQL",
         "Python",
+        "FastAPI",
         "Tableau",
         "DAX",
         "Power Query",
         "Pandas",
         "NumPy",
+        "SQLite",
         "MySQL",
         "Excel",
         "Star Schema",
         "ETL",
-        "KPIs",
-        "EDA",
         "RFM Analysis",
-        "Cohort Analysis",
         "Hypothesis Testing",
-        "XLOOKUP",
+        "Generative AI",
+        "RAG & LangChain",
+        "Amazon Bedrock",
+        "AWS Cloud",
+        "Cybersecurity",
+        "n8n Automation",
         "Laravel",
-        "Vue.js",
         "REST APIs",
     ],
     about=AboutData(
         heading="About me",
         bio=(
             "Dedicated and detail-oriented Data Analyst with 2 years of experience "
-            "in software development and relational database management, and "
-            "experience across end-to-end analytics projects in retail, e-commerce, "
-            "banking, HR, and real estate. Experienced in data cleaning, data "
-            "transformation, data modeling, ETL processes, KPI development, and "
-            "interactive dashboard design using Power BI, DAX, Power Query, and "
-            "Tableau. Proficient in SQL (joins, subqueries, window functions, CTEs), "
-            "Python (Pandas, NumPy), Advanced Excel, exploratory data analysis (EDA), "
-            "statistical analysis, and trend analysis. Successfully completed the "
-            "IBM Data Analyst and Google Data Analytics Professional Certificates, "
-            "with a strong commitment to delivering accurate, data-driven insights "
-            "that support business decision-making."
+            "in software development and relational database management, backed by "
+            "13+ open-source repositories on GitHub spanning data analytics, AI/BI "
+            "engineering, cybersecurity threat scanning, IT operations, and full-stack "
+            "web applications. Experienced in data cleaning, ETL pipelines, star-schema "
+            "modeling, KPI development, statistical hypothesis testing, and interactive "
+            "dashboard design with Power BI, DAX, Power Query, and Tableau. Proficient "
+            "in SQL (CTEs, window functions, joins), Python (Pandas, NumPy, FastAPI), "
+            "Generative AI (RAG, LangChain, Amazon Bedrock), and cloud/security "
+            "fundamentals. Credentialed across IBM, Google, Microsoft, Meta, and AWS "
+            "Professional Certificates in Data Analytics, Power BI, AI Engineering, "
+            "Cybersecurity, and Cloud Architecture."
         ),
         cta_label="Contact Me",
         cta_href="#ct",
@@ -86,72 +93,101 @@ PORTFOLIO_DATA = PortfolioResponse(
     skills=[
         SkillItem(
             number="01",
-            title="BI & Visualization",
+            title="BI & Data Visualization",
             description=(
-                "Power BI, Tableau, DAX, Power Query, Power Pivot, Interactive "
-                "Dashboards, Dashboard Design, Data Storytelling, Drill-Through "
-                "Reports, Slicers."
+                "Power BI (PL-300 Prep), Tableau, DAX, Power Query, Power Pivot, "
+                "Interactive HTML BI Dashboards, Star Schema Modeling, Data "
+                "Storytelling, Drill-Through Reports, Slicers."
             ),
         ),
         SkillItem(
             number="02",
-            title="Programming & Databases",
+            title="Programming, APIs & Databases",
             description=(
-                "SQL (Joins, Subqueries, Window Functions, CTEs, Aggregations, "
-                "Query Optimization), Python (Pandas, NumPy), MySQL, Jupyter Notebooks."
+                "Python (Pandas, NumPy, FastAPI, Pydantic v2, Audio DSP), SQL "
+                "(CTEs, Window Functions, RANK, LAG, NTILE, Joins, Query "
+                "Optimization), SQLite, MySQL, Jupyter Notebooks."
             ),
         ),
         SkillItem(
             number="03",
-            title="Data Analysis",
+            title="Data & Statistical Analysis",
             description=(
-                "Data Cleaning, Data Transformation, Data Modeling, Star Schema, "
-                "ETL Processes, KPI Development, Exploratory Data Analysis (EDA), "
-                "Trend Analysis, Cohort Analysis, RFM Analysis, Customer Segmentation."
+                "Automated ETL Pipelines, Data Quality Auditing, Exploratory Data "
+                "Analysis (EDA), RFM Segmentation, Cohort Retention, Tukey IQR "
+                "Outlier Filtering, Welch's t-test, Pearson Correlation, Hypothesis "
+                "Testing, KPI Development."
             ),
         ),
         SkillItem(
             number="04",
-            title="Statistics",
+            title="Generative AI, LLMs & Agents",
             description=(
-                "Descriptive Statistics, Correlation Analysis, Hypothesis Testing, "
-                "Statistical Analysis, Data Validation."
+                "Generative AI Engineering, RAG & LangChain, Amazon Bedrock AI "
+                "Agents, Prompt Engineering, LLM Fine-Tuning, NL-to-SQL Copilots, "
+                "AI Workflow Automation (n8n, Make.com, DeepSeek)."
             ),
         ),
         SkillItem(
             number="05",
-            title="Microsoft Excel",
+            title="Cloud & DevOps",
             description=(
-                "PivotTables, Power Query, Advanced Formulas, XLOOKUP, Data "
-                "Validation, Conditional Formatting, Excel Dashboards."
+                "AWS Cloud Solutions Architecture, Data Lakes on AWS, Serverless "
+                "Python Automation on AWS, Google Cloud Generative AI, Docker, "
+                "Git & GitHub."
             ),
         ),
         SkillItem(
             number="06",
-            title="Web Development",
+            title="Cybersecurity & Threat Analysis",
             description=(
-                "PHP, Laravel, Vue.js, Eloquent ORM, RESTful APIs, MVC Architecture."
+                "SIEM Log Triage (MITRE ATT&CK), Phishing URL & Email Spoofing "
+                "Analysis (SPF, DKIM, DMARC), HTTP Security Header Auditing (HSTS, "
+                "CSP), SHA-256 Integrity Verification, Linux & Network Security."
             ),
         ),
         SkillItem(
             number="07",
-            title="Tools",
-            description="Git, GitHub, Postman, VS Code, Microsoft Office.",
+            title="IT Support & Operations",
+            description=(
+                "ITIL SLA Auditing (P1-P4), Endpoint Diagnostics (DNS, TCP, TLS "
+                "Certificate Checks), Hardware Asset & Warranty Tracking, L1/L2 "
+                "Runbooks, Troubleshooting & Incident Triage."
+            ),
         ),
         SkillItem(
             number="08",
-            title="Business & Reporting",
+            title="Excel & Business Analysis",
             description=(
-                "Business Problem Solving, Stakeholder Reporting, Requirement "
-                "Gathering, Insight Communication, Data-Driven Decision-Making."
+                "PivotTables, Power Query, XLOOKUP, Data Validation, Process "
+                "Modeling (Visio), Power Platform, Requirement Gathering, "
+                "Stakeholder Reporting, Agile & Project Management (CAPM Prep)."
             ),
         ),
         SkillItem(
             number="09",
+            title="Full-Stack Web Development",
+            description=(
+                "PHP 8.3 (OOP, PDO), Laravel MVC, Eloquent ORM, Blade UI, "
+                "Vue.js, React + Vite, Bearer-Token RBAC, RESTful JSON APIs, "
+                "PHPUnit & Pytest."
+            ),
+        ),
+        SkillItem(
+            number="10",
+            title="Tools & Platforms",
+            description=(
+                "Git, GitHub, VS Code, Postman, Docker, Power BI Service, "
+                "Microsoft Office, n8n."
+            ),
+        ),
+        SkillItem(
+            number="11",
             title="Soft Skills",
             description=(
-                "Analytical Thinking, Attention to Detail, Problem Solving, Team "
-                "Collaboration, Time Management, Adaptability."
+                "Analytical Thinking, Business Problem Solving, Data-Driven "
+                "Decision-Making, Attention to Detail, Team Collaboration, "
+                "Adaptability."
             ),
         ),
     ],
@@ -177,117 +213,202 @@ PORTFOLIO_DATA = PortfolioResponse(
     projects=[
         ProjectItem(
             number="01",
-            category="Power BI, SQL, DAX, Excel",
-            title="Retail Sales Performance Analysis",
+            category="Python, SQLite Star Schema, SQL CTEs, RFM",
+            title="Retail Sales & RFM Customer Analytics",
+            repo_url=f"{GITHUB_PROFILE_URL}/retail-sales-rfm-analytics",
             stat=ProjectStat(
-                value="62%",
-                label="of total revenue from top 5 categories; 30% faster refresh across 500K+ records",
+                value="1,670+",
+                label="retail transactions ETL-audited into a SQLite star schema with RFM & cohort retention",
             ),
             highlights=[
-                "Identified top 5 product categories contributing 62% of total revenue and flagged a 14% decline in underperforming regions via interactive Power BI dashboards.",
-                "Cleaned and modeled 500K+ transactional records using SQL and Power Query into a star-schema model, cutting refresh time by 30%.",
-                "Enabled data-driven inventory and promotion decisions by tracking sales, profit margin, and YoY growth KPIs.",
+                "Built an automated Python ETL pipeline deduplicating order lines, filtering returns/nulls, normalizing mixed date formats, and loading a SQLite star schema (dim_customers, dim_products, dim_date, fact_sales).",
+                "Implemented SQL CTE and window-function analytics (LAG, RANK, NTILE) alongside Pareto category share and quarterly cohort retention.",
+                "Rendered an interactive executive HTML BI dashboard and data quality audit report with end-to-end automated unit tests.",
             ],
-            tags=["Star Schema", "DAX Measures", "Drill-through"],
+            tags=["Star Schema", "SQL Window Functions", "RFM & Cohorts"],
             chart_data=[45, 72, 60, 92, 68, 84, 78],
         ),
         ProjectItem(
             number="02",
-            category="Python, Pandas, SQL, Tableau",
-            title="Customer Churn Analysis",
+            category="Python, SQL, Welch t-test, Pearson r",
+            title="UAE Real Estate Market & Rental Yield Analytics",
+            repo_url=f"{GITHUB_PROFILE_URL}/uae-real-estate-market-analysis",
             stat=ProjectStat(
-                value="22%",
-                label="churn rate uncovered across 10K+ customer records",
+                value="2,100+",
+                label="UAE property listings analyzed across 4 emirates with IQR filtering & hypothesis testing",
             ),
             highlights=[
-                "Analyzed 10K+ customer records to uncover a 22% churn rate, identifying contract type and support tickets as top drivers.",
-                "Built Tableau dashboards with cohort analysis and retention KPIs for targeted retention strategies.",
-                "Handled missing values, outliers, and duplicates with Python and Pandas prior to modeling.",
+                "Cleaned and analyzed 2,100+ listings across Abu Dhabi, Dubai, Sharjah, and Ajman using Tukey 1.5*IQR outlier filtering to benchmark rental yields and demand-tier valuation gaps.",
+                "Conducted Welch's two-sample t-test and Pearson correlation modeling to quantify statistically significant waterfront AED/sq.ft. premiums.",
+                "Built SQL yield percentile queries (PERCENT_RANK, RANK OVER PARTITION BY emirate) and an emirate-filterable HTML BI dashboard.",
             ],
-            tags=["Cohort Analysis", "EDA", "Retention KPIs"],
-            chart_data=[80, 66, 58, 49, 41, 35, 22],
+            tags=["Hypothesis Testing", "SQL Percentiles", "UAE Market"],
+            chart_data=[48, 60, 72, 68, 84, 90, 96],
         ),
         ProjectItem(
             number="03",
-            category="SQL, Excel, Power BI",
-            title="E-Commerce Customer Behavior Analysis",
+            category="Python, SQLite Joins & CTEs, Credit Risk KPIs",
+            title="Banking Loan Default Risk Analytics",
+            repo_url=f"{GITHUB_PROFILE_URL}/banking-loan-risk-analytics",
             stat=ProjectStat(
-                value="55%",
-                label="of total revenue generated by top 18% RFM customer segment",
+                value="1,500+",
+                label="borrower loan applications segmented across Prime, Near-Prime & Subprime credit tiers",
             ),
             highlights=[
-                "Segmented customers with RFM analysis using SQL window functions and CTEs, finding 18% of customers drove 55% of revenue.",
-                "Built Power BI dashboards tracking conversion rate, average order value, and repeat purchase rate, surfacing a 20% checkout drop-off.",
-                "Recommended targeted retention and checkout improvements from purchase frequency, LTV, and cart abandonment trends.",
+                "Evaluated 1,500+ borrower loan applications across credit tiers, income bands, debt-to-income (DTI) ratios, and loan purposes using SQLite joins and CTEs.",
+                "Quantified default-rate spreads and exposure-at-default metrics across borrower risk segments to support credit underwriting decisions.",
+                "Delivered an interactive HTML BI risk dashboard backed by automated pipeline unit tests.",
             ],
-            tags=["RFM Analysis", "Window Functions", "CTEs"],
-            chart_data=[30, 48, 62, 74, 88, 70, 95],
-        ),
-        ProjectItem(
-            number="04",
-            category="Excel, Power BI, Statistics",
-            title="HR Attrition and Employee Performance Analysis",
-            stat=ProjectStat(
-                value="16%",
-                label="attrition rate driven by overtime and low job satisfaction",
-            ),
-            highlights=[
-                "Quantified a 16% attrition rate and pinpointed overtime and low job satisfaction as key contributors using PivotTables, Power Query, and DAX.",
-                "Applied correlation analysis and hypothesis testing across salary band, tenure, and attrition in an interactive Power BI report.",
-                "Built KPI views for headcount, department attrition, and average tenure to support workforce planning.",
-            ],
-            tags=["Hypothesis Testing", "PivotTables", "DAX"],
-            chart_data=[42, 55, 68, 82, 64, 52, 46],
-        ),
-        ProjectItem(
-            number="05",
-            category="SQL, Power BI, Excel",
-            title="Banking Loan Default Risk Analysis",
-            stat=ProjectStat(
-                value="9-15%",
-                label="higher default rate in high-risk borrower segments",
-            ),
-            highlights=[
-                "Identified high-risk borrower segments with a 9% to 15% higher default rate using SQL joins, subqueries, and aggregations.",
-                "Designed a Power BI dashboard with DAX KPIs (default rate, approval rate, average loan amount) and region/loan-type drill-downs.",
-                "Compared default patterns across income bands, loan purposes, and credit scores to support credit risk decisions.",
-            ],
-            tags=["SQL Joins", "Risk KPIs", "Drill-down"],
+            tags=["SQL Joins & CTEs", "Credit Risk KPIs", "BI Dashboard"],
             chart_data=[34, 46, 58, 76, 84, 91, 65],
         ),
         ProjectItem(
-            number="06",
-            category="Python, SQL, Tableau",
-            title="Food Delivery Analytics (Swiggy/Zomato Style)",
+            number="04",
+            category="Python, FastAPI, Pydantic v2, SQLite",
+            title="Customer Churn & Retention Analytics App",
+            repo_url=f"{GITHUB_PROFILE_URL}/fastapi-churn-analytics-app",
             stat=ProjectStat(
-                value="+27%",
-                label="delivery delays during weekends & rain across 100K+ orders",
+                value="4 APIs",
+                label="live churn-risk simulator, tenure cohorts & filterable account risk watchlists",
             ),
             highlights=[
-                "Analyzed 100K+ order records to identify peak-hour demand patterns and a 27% spike in delays on weekends and rainy days.",
-                "Built Tableau dashboards visualizing delivery time, restaurant ratings, and cancellation trends.",
-                "Identified operational bottlenecks across delivery zones, order volume, and cancellation reasons.",
+                "Developed a full-stack FastAPI + SQLite analytics web app exposing /api/overview, /api/cohorts, /api/customers, and POST /api/predict-risk endpoints.",
+                "Built an interactive dashboard visualizing MRR at risk, contract/support-ticket churn drivers, and a real-time churn scoring simulator.",
+                "Verified REST API contracts and edge cases with a full FastAPI TestClient pytest suite.",
             ],
-            tags=["Peak-Hour Trends", "Tableau", "Bottlenecks"],
-            chart_data=[40, 58, 74, 95, 88, 67, 82],
+            tags=["FastAPI", "Cohort Retention", "Risk Simulator"],
+            chart_data=[80, 66, 58, 49, 41, 35, 22],
+        ),
+        ProjectItem(
+            number="05",
+            category="Python, FastAPI, CSV Auto-Profiler, NL-to-Chart",
+            title="AI BI Dashboard Studio",
+            repo_url=f"{GITHUB_PROFILE_URL}/ai-bi-dashboard-studio",
+            stat=ProjectStat(
+                value="1-Click",
+                label="auto-profiled CSV schemas, KPI recommendations & standalone HTML export",
+            ),
+            highlights=[
+                "Engineered self-service BI dashboard software that auto-profiles uploaded CSV schemas (numeric, categorical, date) and flags missing values.",
+                "Built a natural-language prompt-to-chart query engine recommending starter KPIs and visualizations.",
+                "Added one-click standalone HTML executive dashboard export for offline stakeholder sharing.",
+            ],
+            tags=["Self-Service BI", "NL-to-Chart", "FastAPI"],
+            chart_data=[38, 55, 70, 64, 86, 92, 95],
+        ),
+        ProjectItem(
+            number="06",
+            category="Python, FastAPI, SQLite, NL-to-SQL",
+            title="AI SQL Insights Copilot",
+            repo_url=f"{GITHUB_PROFILE_URL}/ai-sql-insights-copilot",
+            stat=ProjectStat(
+                value="Read-Only",
+                label="SQL validation guard translating plain-English questions into safe SQL & insights",
+            ),
+            highlights=[
+                "Created an AI NL-to-SQL & Insights Copilot translating plain-English business and IT support SLA questions into executable SQLite queries.",
+                "Enforced a strict read-only SQL validation guard blocking multi-statement injection and destructive keywords (DROP, DELETE, UPDATE, ALTER).",
+                "Generated automated executive narrative summaries directly from query result sets.",
+            ],
+            tags=["NL-to-SQL", "SQL Guard", "Executive Insights"],
+            chart_data=[42, 58, 71, 79, 85, 90, 94],
         ),
         ProjectItem(
             number="07",
-            category="Python, SQL, Power BI",
-            title="UAE Real Estate Market Analysis",
+            category="Python, FastAPI, Audio DSP (F0), SRT Lip-Sync",
+            title="AI Voice Cloning & Dubbing Studio",
+            repo_url=f"{GITHUB_PROFILE_URL}/ai-voice-dubbing-studio",
             stat=ProjectStat(
-                value="19%",
-                label="price gap between top-demand and low-demand areas (50K+ listings)",
+                value="6 Langs",
+                label="speaker F0 pitch/timbre fingerprinting, SRT alignment & formant preview synthesis",
             ),
             highlights=[
-                "Analyzed 50K+ property listing records using Python, Pandas, and SQL to uncover price trends and a 19% demand price gap.",
-                "Built Power BI dashboards with DAX measures for price per sq. ft., rental yield, and listing volume by emirate, area, and property type.",
-                "Supported investment and pricing decisions by comparing price trends and rental yields across locations.",
+                "Engineered a FastAPI audio studio extracting speaker pitch (F0 Hz), RMS energy, and timbre fingerprints from 16-bit PCM .wav samples.",
+                "Built an SRT lip-sync aligner adapting dialogue across 6 languages with speech-rate fit metrics and phase-continuous formant preview synthesis.",
+                "Architected pluggable ElevenLabs and XTTS-v2 synthesis adapters for production voice cloning workflows.",
             ],
-            tags=["Price / Sq. Ft.", "Rental Yield", "DAX Measures"],
-            chart_data=[48, 60, 72, 68, 84, 90, 96],
+            tags=["Audio DSP", "SRT Alignment", "GenAI Adapters"],
+            chart_data=[35, 52, 68, 82, 74, 88, 91],
+        ),
+        ProjectItem(
+            number="08",
+            category="Python, FastAPI, SIEM Logs, MITRE ATT&CK",
+            title="Cyber SOC Threat Scanner",
+            repo_url=f"{GITHUB_PROFILE_URL}/cyber-soc-threat-scanner",
+            stat=ProjectStat(
+                value="MITRE",
+                label="SIEM brute-force, SQLi, XSS & path-traversal detection with header grading",
+            ),
+            highlights=[
+                "Built a SOC threat scanner parsing auth and web access logs to flag SSH brute-force bursts (T1110), SQL injection (T1190), XSS (T1059.007), and path traversal (T1083).",
+                "Implemented HTTP security header grading (HSTS, CSP, X-Frame-Options) and password entropy auditing.",
+                "Added SHA-256 baseline file integrity verification for endpoint tamper detection.",
+            ],
+            tags=["SIEM Analysis", "MITRE ATT&CK", "Header Audit"],
+            chart_data=[40, 62, 75, 88, 70, 84, 92],
+        ),
+        ProjectItem(
+            number="09",
+            category="Python, FastAPI, SPF/DKIM/DMARC, Threat Scoring",
+            title="Phishing URL & Email Threat Analyzer",
+            repo_url=f"{GITHUB_PROFILE_URL}/phishing-url-email-analyzer",
+            stat=ProjectStat(
+                value="DMARC",
+                label="homoglyph URL scoring, header spoofing detection & attachment risk triage",
+            ),
+            highlights=[
+                "Developed a phishing triage app scoring suspicious URLs for raw IP hosts, punycode (xn--) homoglyphs, credential-lure patterns, and risky TLDs.",
+                "Automated From vs Reply-To/Return-Path spoofing checks and SPF/DKIM/DMARC authentication failure parsing.",
+                "Flagged high-risk email attachments and social-engineering urgency indicators.",
+            ],
+            tags=["Phishing Triage", "SPF/DKIM/DMARC", "Threat Scoring"],
+            chart_data=[36, 54, 67, 81, 76, 89, 93],
+        ),
+        ProjectItem(
+            number="10",
+            category="PHP 8.3, Laravel MVC, Eloquent ORM, PHPUnit",
+            title="Laravel IT Helpdesk & Asset Portal",
+            repo_url=f"{GITHUB_PROFILE_URL}/laravel-it-helpdesk-portal",
+            stat=ProjectStat(
+                value="ITIL SLA",
+                label="relational asset/ticket workflows, Form Request validation & PHPUnit feature tests",
+            ),
+            highlights=[
+                "Engineered a full-stack Laravel MVC IT Helpdesk & Asset Management Portal with relational migrations (users, it_assets, tickets, ticket_comments).",
+                "Implemented Form Request validation, automatic SLA due-date tracking, and Blade UI alongside JSON REST APIs.",
+                "Verified ticket lifecycle and API behavior using automated PHPUnit feature tests.",
+            ],
+            tags=["Laravel MVC", "Eloquent ORM", "PHPUnit"],
+            chart_data=[44, 59, 68, 77, 83, 89, 95],
         ),
     ],
+    more_repos=[
+        RepoHighlight(
+            name="php-ecommerce-rbac-api",
+            category="PHP 8.3 OOP · SQLite PDO",
+            summary="E-Commerce REST API with password-hashed auth, Bearer-token RBAC (admin vs customer), and ACID transactional checkout.",
+            repo_url=f"{GITHUB_PROFILE_URL}/php-ecommerce-rbac-api",
+        ),
+        RepoHighlight(
+            name="it-support-diagnostics-toolkit",
+            category="Python CLI · Networking & TLS",
+            summary="Cross-platform IT support CLI for disk/CPU health audits, DNS latency & TCP port probes, TLS expiry checks, and log triage.",
+            repo_url=f"{GITHUB_PROFILE_URL}/it-support-diagnostics-toolkit",
+        ),
+        RepoHighlight(
+            name="it-asset-knowledge-base-cli",
+            category="Python · SQLite · ITIL",
+            summary="IT Operations & Knowledge Base portal tracking hardware warranties, P1-P4 ITIL SLA compliance, and searchable L1/L2 runbooks.",
+            repo_url=f"{GITHUB_PROFILE_URL}/it-asset-knowledge-base-cli",
+        ),
+        RepoHighlight(
+            name="EmotionDetection",
+            category="Python · Computer Vision",
+            summary="Facial emotion recognition project built with Python computer vision pipelines.",
+            repo_url=f"{GITHUB_PROFILE_URL}/EmotionDetection",
+        ),
+    ],
+    github_profile_url=GITHUB_PROFILE_URL,
     education=[
         EducationItem(
             degree="Bachelor of Technology (B.Tech), Information Technology",
@@ -298,19 +419,105 @@ PORTFOLIO_DATA = PortfolioResponse(
     certifications=[
         CertificationItem(
             title="IBM Data Analyst Professional Certificate",
-            issuer="Coursera",
+            issuer="IBM · Coursera",
             year="2026",
+            category="Data & BI",
         ),
         CertificationItem(
             title="Google Data Analytics Professional Certificate",
-            issuer="Coursera",
+            issuer="Google · Coursera",
             year="2026",
+            category="Data & BI",
+        ),
+        CertificationItem(
+            title="Google Advanced Data Analytics Professional Certificate",
+            issuer="Google · Coursera",
+            year="2026",
+            category="Data & BI",
+        ),
+        CertificationItem(
+            title="Microsoft Power BI Data Analyst Professional Certificate (PL-300 Prep)",
+            issuer="Microsoft · Coursera",
+            year="2026",
+            category="Data & BI",
+        ),
+        CertificationItem(
+            title="Meta Data Analyst Professional Certificate",
+            issuer="Meta · Coursera",
+            year="2026",
+            category="Data & BI",
+        ),
+        CertificationItem(
+            title="IBM Business Analyst Professional Certificate",
+            issuer="IBM · Coursera",
+            year="2026",
+            category="Business & BI",
+        ),
+        CertificationItem(
+            title="Microsoft Business Analyst Professional Certificate",
+            issuer="Microsoft · Coursera",
+            year="2026",
+            category="Business & BI",
+        ),
+        CertificationItem(
+            title="IBM Generative AI Engineering Professional Certificate",
+            issuer="IBM · Coursera",
+            year="2026",
+            category="AI & GenAI",
+        ),
+        CertificationItem(
+            title="IBM AI Developer Professional Certificate",
+            issuer="IBM · Coursera",
+            year="2026",
+            category="AI & GenAI",
+        ),
+        CertificationItem(
+            title="AWS Generative AI & AI Agents with Amazon Bedrock",
+            issuer="AWS · Coursera",
+            year="2026",
+            category="AI & GenAI",
+        ),
+        CertificationItem(
+            title="Google Cloud Generative AI Leader Professional Certificate",
+            issuer="Google Cloud · Coursera",
+            year="2026",
+            category="AI & GenAI",
+        ),
+        CertificationItem(
+            title="IBM AI Product Manager Professional Certificate",
+            issuer="IBM · Coursera",
+            year="2026",
+            category="AI & Product",
+        ),
+        CertificationItem(
+            title="Google Cybersecurity Professional Certificate",
+            issuer="Google · Coursera",
+            year="2026",
+            category="Cybersecurity",
+        ),
+        CertificationItem(
+            title="Google IT Automation with Python Professional Certificate",
+            issuer="Google · Coursera",
+            year="2026",
+            category="Automation",
+        ),
+        CertificationItem(
+            title="AWS Cloud Solutions Architect Professional Certificate",
+            issuer="AWS · Coursera",
+            year="2026",
+            category="Cloud",
+        ),
+        CertificationItem(
+            title="Google Project Management Professional Certificate",
+            issuer="Google · Coursera",
+            year="2026",
+            category="Project Mgmt",
         ),
     ],
     achievements=[
-        "Completed 7 end-to-end analytics projects using Power BI, Tableau, SQL, Python, and Excel.",
-        "Earned IBM and Google Data Analytics certifications in 2026, strengthening SQL and visualization skills.",
-        "Reduced login errors by 80% and delivered a full-stack e-commerce application as a PHP Laravel Developer.",
+        "Published 13+ end-to-end engineering & analytics repositories on GitHub covering Power BI/SQL analytics, FastAPI AI copilots, cybersecurity scanners, and Laravel portals.",
+        "Earned 16+ industry Professional Certificates in 2026 across IBM, Google, Microsoft, Meta, and AWS in Data Analytics, Power BI, Generative AI, Cloud, and Cybersecurity.",
+        "Reduced login errors by 80% and delivered a full-stack e-commerce application as a PHP Laravel Developer at Ucpro.",
     ],
     contact=ContactData(
         heading="Contact",
@@ -321,8 +528,12 @@ PORTFOLIO_DATA = PortfolioResponse(
                 label="LinkedIn",
                 href="https://linkedin.com/in/hafis-mohamed-p",
             ),
+            ContactLink(
+                label="GitHub",
+                href=GITHUB_PROFILE_URL,
+            ),
         ],
-        
+        portfolio_handle="github.com/HafisHazz",
         location_line="Hafis Mohamed \u00b7 Abu Dhabi, UAE",
     ),
 )

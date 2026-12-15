@@ -20,6 +20,7 @@ class HeroData(BaseModel):
     tagline: str
     cta_label: str
     cta_href: str
+    github_url: str | None = None
     photo_src: str
     photo_alt: str
     chips: list[FloatingChip]
@@ -57,10 +58,18 @@ class ProjectItem(BaseModel):
     number: str
     category: str
     title: str
+    repo_url: str | None = None
     stat: ProjectStat
     highlights: list[str]
     tags: list[str]
     chart_data: list[int]
+
+
+class RepoHighlight(BaseModel):
+    name: str
+    category: str
+    summary: str
+    repo_url: str
 
 
 class EducationItem(BaseModel):
@@ -73,6 +82,7 @@ class CertificationItem(BaseModel):
     title: str
     issuer: str
     year: str
+    category: str | None = None
 
 
 class ContactLink(BaseModel):
@@ -96,6 +106,8 @@ class PortfolioResponse(BaseModel):
     skills: list[SkillItem]
     experience: list[ExperienceItem]
     projects: list[ProjectItem]
+    more_repos: list[RepoHighlight] = []
+    github_profile_url: str | None = None
     education: list[EducationItem]
     certifications: list[CertificationItem]
     achievements: list[str]

@@ -19,16 +19,26 @@ def test_get_portfolio() -> None:
     assert response.status_code == 200
     payload = response.json()
     assert payload["hero"]["greeting"] == "Hi, i'm hafis"
-    assert len(payload["marquee_skills"]) == 21
-    assert len(payload["skills"]) == 9
+    assert payload["hero"]["github_url"] == "https://github.com/HafisHazz"
+    assert payload["github_profile_url"] == "https://github.com/HafisHazz"
+    assert len(payload["marquee_skills"]) == 24
+    assert len(payload["skills"]) == 11
     assert len(payload["experience"]) == 1
     assert payload["experience"][0]["company"] == "Ucpro"
-    assert len(payload["projects"]) == 7
+    assert len(payload["projects"]) == 10
+    assert len(payload["more_repos"]) == 4
+    assert all(
+        proj["repo_url"].startswith("https://github.com/HafisHazz/")
+        for proj in payload["projects"]
+    )
     assert len(payload["education"]) == 1
-    assert len(payload["certifications"]) == 2
+    assert len(payload["certifications"]) == 16
     assert len(payload["achievements"]) == 3
     assert payload["contact"]["email"] == "hafispmh755@gmail.com"
-    
+    assert any(
+        link["href"] == "https://github.com/HafisHazz"
+        for link in payload["contact"]["links"]
+    )
 
 
 def test_get_experience() -> None:
@@ -45,7 +55,7 @@ def test_get_projects_filter() -> None:
     assert response.status_code == 200
     projects = response.json()
     assert len(projects) == 1
-    assert projects[0]["title"] == "E-Commerce Customer Behavior Analysis"
+    assert projects[0]["title"] == "Retail Sales & RFM Customer Analytics"
 
 
 def test_serve_built_react_spa() -> None:

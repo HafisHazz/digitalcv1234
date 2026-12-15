@@ -113,7 +113,15 @@ nav a:hover {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
+  gap: 1rem;
   padding: 0 1.5rem 1.75rem;
+}
+.bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: flex-end;
 }
 .bar p {
   font-weight: 300;
@@ -489,7 +497,7 @@ nav a:hover {
   margin-bottom: 3rem;
 }
 .sw {
-  height: 85vh;
+  height: 76vh;
 }
 .pc {
   position: sticky;
@@ -508,6 +516,26 @@ nav a:hover {
   gap: 0.75rem;
   margin-bottom: 1rem;
   padding: 0 0.5rem;
+}
+.top-info {
+  flex: 1;
+  min-width: 200px;
+}
+.proj-repo-link {
+  border: 1px solid rgba(237, 233, 81, 0.55);
+  color: var(--y);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+.proj-repo-link:hover {
+  background: var(--y);
+  color: #1a1601;
 }
 .top b {
   font-weight: 900;
@@ -606,6 +634,64 @@ nav a:hover {
   padding: 0.2rem 0.7rem;
   font-size: 0.75rem;
 }
+.more-repos {
+  max-width: 64rem;
+  margin: 3.5rem auto 0;
+}
+.more-repos-title {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: clamp(1.1rem, 2.2vw, 1.6rem);
+  letter-spacing: 0.02em;
+  margin-bottom: 1.25rem;
+  color: var(--y);
+}
+.more-repos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+.repo-mini-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border: 1px solid rgba(244, 240, 216, 0.25);
+  border-radius: 24px;
+  background: #1d1705;
+  padding: 1.25rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.repo-mini-card:hover {
+  border-color: var(--y);
+  transform: translateY(-2px);
+}
+.repo-mini-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--y);
+}
+.repo-mini-head strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+  word-break: break-word;
+}
+.repo-mini-card small {
+  font-weight: 300;
+  opacity: 0.65;
+  font-size: 0.78rem;
+}
+.repo-mini-card p {
+  font-weight: 300;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+.proj-github-cta {
+  margin-top: 2.5rem;
+  text-align: center;
+}
 
 /* credentials */
 #cred {
@@ -686,6 +772,46 @@ nav a:hover {
   height: 6px;
   border-radius: 50%;
   background: var(--bg);
+}
+.cert-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+.cert-card {
+  border: 1px solid rgba(18, 13, 2, 0.12);
+  border-radius: 18px;
+  padding: 1rem 1.1rem;
+  background: #ffffff;
+}
+.cert-cat {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--y);
+}
+.cert-card strong {
+  display: block;
+  font-weight: 500;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+.cert-card p {
+  font-weight: 300;
+  font-size: 0.85rem;
+  opacity: 0.72;
+  margin-top: 0.25rem;
+}
+@media (min-width: 768px) {
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* contact */

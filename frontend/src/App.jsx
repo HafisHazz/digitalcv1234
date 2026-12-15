@@ -68,7 +68,11 @@ export default function App() {
       <AboutSection about={portfolio.about} />
       <SkillsSection skills={portfolio.skills} />
       <ExperienceSection experience={portfolio.experience} />
-      <ProjectsSection projects={portfolio.projects} />
+      <ProjectsSection
+        projects={portfolio.projects}
+        moreRepos={portfolio.more_repos}
+        githubProfileUrl={portfolio.github_profile_url}
+      />
       <CredentialsSection
         education={portfolio.education}
         certifications={portfolio.certifications}
